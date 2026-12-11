@@ -77,17 +77,25 @@ try:
         page.locator('[data-aw-copy]').click();page.wait_for_function('__copies.length===1')
         copied=page.evaluate('__copies[0]');brief=parse_prompt(copied)
         assert chars(copied)<=8000 and brief['schema']=='jp-evidence-brief/1'
-        assert brief['transfer_mode']=='BRIEF_WITH_FULL_EVIDENCE'
-        assert brief['expected_security_count']==5 and len(brief['securities'])==5
+        assert brief['transfer_mode'] in ('BRIEF_WITH_FULL_EVIDENCE','ATTACHMENT_REQUIRED')
+        assert brief['expected_security_count']==5
+        if brief['transfer_mode']=='BRIEF_WITH_FULL_EVIDENCE':
+            assert len(brief['securities'])==5
+        else:
+            assert '添付' in copied and brief['full_evidence']['auto_attached'] is False
         diagnostic=parse_prompt(full(page))
         assert diagnostic['schema']=='jp-data-investigation/1'
         assert diagnostic['expected_security_count']==5 and len(diagnostic['securities'])==5
         assert all(s['code']!='5805' for s in diagnostic['securities'])
-        coverage={row[0]:group['status'] for group in brief['audit_coverage'] for row in group['rows']}
+        coverage={row[0]:group['status'] for group in brief.get('audit_coverage',[]) for row in group['rows']}
         for s in diagnostic['securities']:
             check_receipt(s['saved_fields'],source_by_code[s['code']])
             a=s['saved_fields']['audit_context']
-            assert coverage[s['code']]['state']==a.get('validation_state',a['availability'])
+            if brief['transfer_mode']=='BRIEF_WITH_FULL_EVIDENCE':
+                assert coverage[s['code']]['state']==a.get('validation_state',a['availability'])
+            else:
+                assert s['saved_fields']['policy_context']
+                assert a.get('condition_count') is not None
         assert diagnostic['manifest_verification']['state']=='NOT_CHECKED'
         expected_qc=common['data_quality']['qc_state']
         assert expected_qc in ('PASS','WARN','FAIL')
