@@ -13,6 +13,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read
 
 concurrency:
   group: pages
@@ -53,5 +54,21 @@ jobs:
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: docs
+      - name: Wait for Pages artifact API visibility
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 18); do
+            if result="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?per_page=100" --jq '[.artifacts[] | select(.name=="github-pages" and .expired==false)] | length')" && [ "${result}" -ge 1 ]; then
+              echo "GitHub Pages artifact is visible on attempt ${attempt}."
+              exit 0
+            fi
+            echo "::notice::Waiting for freshly uploaded Pages artifact to become visible (${attempt}/18)."
+            sleep 5
+          done
+          echo "::error::Pages artifact not visible within 90 seconds; do not claim deployment success."
+          exit 1
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

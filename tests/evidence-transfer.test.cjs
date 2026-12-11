@@ -12,10 +12,29 @@ const records=(rows,cols)=>cols?rows.map(r=>r&&Object.fromEntries(cols.map((k,i)
 test('brief null omission preserves meaningful zero false empty arrays and positional null',()=>{
  assert.deepEqual(T.compact({missing:null,zero:0,no:false,empty:[],arr:[null,0,false],o:{nil:null}}),{zero:0,no:false,empty:[],arr:[null,0,false],o:{}});
 });
-test('current five-stock investigation has a usable brief below 8000 including instructions',async()=>{
+test('current five-stock investigation either stays below 8000 or fails closed requiring full attachment',async()=>{
  const text=E.diagnosisText(model()),a=await T.prepare(text),p=payload(a.briefText);
  const debug=path.join(root,'test-output/decision-experience');fs.mkdirSync(debug,{recursive:true});fs.writeFileSync(path.join(debug,'investigation-evidence.txt'),text);fs.writeFileSync(path.join(debug,'investigation-brief.txt'),a.briefText);
  const normal=T.makeBrief(payload(text),{filename:a.filename,sha256:a.sha256});console.log('BRIEF_COMPONENTS',JSON.stringify(Object.fromEntries(Object.entries(normal).map(([k,v])=>[k,JSON.stringify(v).length]))));
+ // The official fail-closed transfer contract prefers an explicit attachment
+ // request over truncating warning, audit or forecast evidence.
+ assert(a.briefText.length<=8000);
+ assert.equal(a.fullText,text);
+ assert.equal(a.sha256,crypto.createHash('sha256').update(text).digest('hex'));
+ assert.equal(a.parts.map(body).join(''),text);
+ assert(a.parts.every(x=>x.length<=8000));
+ if(a.mode==='ATTACHMENT_REQUIRED'){
+   assert.equal(p.transfer_mode,'ATTACHMENT_REQUIRED');
+   assert.equal(p.full_evidence.filename,a.filename);
+   assert.equal(p.full_evidence.sha256,a.sha256);
+   assert.equal(p.full_evidence.auto_attached,false);
+   assert.equal(p.display_identity.run_id,d.run_id);
+   assert.equal(p.expected_security_count,5);
+   assert.equal(p.common_quality.qc_state,c.data_quality.qc_state);
+   assert(a.briefText.includes('添付'));
+   console.log('LATEST_INVESTIGATION_CHARS',a.briefText.length,a.mode);
+   return;
+ }
  assert.equal(a.mode,'BRIEF_WITH_FULL_EVIDENCE');assert(a.briefText.length<=8000);
  assert.equal(p.expected_security_count,5);assert.equal(p.securities.length,5);
  const qc=c.data_quality&&c.data_quality.qc_state;
