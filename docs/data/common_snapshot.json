@@ -10,12 +10,12 @@
     "state": "CONFIRMED"
   },
   "incident": {
-    "level": "WARNING",
+    "level": "BLOCKED",
     "error_codes": []
   },
   "data_quality": {
     "data_state": "FRESH",
-    "qc_state": "WARN",
+    "qc_state": "FAIL",
     "completeness_pct": null
   },
   "decision_scope": "MULTI",
@@ -25,7 +25,7 @@
       "subject_type": "SECURITY",
       "subject_label": "横河電機",
       "ticker": "6841.T",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -84,7 +84,7 @@
       "subject_type": "SECURITY",
       "subject_label": "ファナック",
       "ticker": "6954.T",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -148,7 +148,7 @@
       "subject_type": "SECURITY",
       "subject_label": "神戸物産",
       "ticker": "3038.T",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -168,7 +168,7 @@
         {
           "id": null,
           "category": "DATA_QUALITY",
-          "label": "Production Source Contract未確定",
+          "label": "Source照合不一致: HIGH_MISMATCH",
           "status": "BLOCKED",
           "impact": "BLOCKING",
           "required": true,
@@ -182,7 +182,7 @@
       "subject_type": "SECURITY",
       "subject_label": "NTT",
       "ticker": "9432.T",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -260,7 +260,7 @@
       "subject_type": "SECURITY",
       "subject_label": "鹿島建設",
       "ticker": "1812.T",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -282,15 +282,6 @@
           "status": "PENDING",
           "impact": "NEUTRAL",
           "required": true,
-          "purpose": "ADD"
-        },
-        {
-          "id": null,
-          "category": "TECHNICAL",
-          "label": "出来高20日平均以上",
-          "status": "PENDING",
-          "impact": "NEUTRAL",
-          "required": false,
           "purpose": "ADD"
         }
       ],
@@ -316,7 +307,7 @@
     }
   ],
   "timestamps": {
-    "market_as_of": "2026-12-14",
-    "calculated_at": "2026-12-14T23:23:53.912296+09:00"
+    "market_as_of": "2026-12-15",
+    "calculated_at": "2026-12-15T16:46:07.834609+09:00"
   }
 }

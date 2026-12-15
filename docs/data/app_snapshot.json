@@ -4,30 +4,26 @@
   "engine_version": "1.3.4",
   "analytics_version": "1.2.0-shadow",
   "decision_mode": "SHADOW",
-  "run_id": "RUN_20261214_1700",
-  "run_status": "SHADOW_COMMITTED",
-  "latest_decision_run_id": "RUN_20261214_1700",
-  "latest_decision_as_of": "2026-12-14",
-  "market_run_id": "RUN_20261214_1700",
-  "market_run_status": "SHADOW_COMMITTED",
+  "run_id": "RUN_20261215_1700",
+  "run_status": "SHADOW_PARTIAL",
+  "latest_decision_run_id": "RUN_20261215_1700",
+  "latest_decision_as_of": "2026-12-15",
+  "market_run_id": "RUN_20261215_1700",
+  "market_run_status": "SHADOW_PARTIAL",
   "market_environment": [
     {
       "market_id": "NIKKEI225",
       "ticker": "^N225",
       "name": "日経平均",
       "status": "OK",
-      "value": 58683.558594,
-      "change_pct": 1.9438,
-      "direction": "UP",
-      "as_of": "2026-12-14",
+      "value": 58198.210938,
+      "change_pct": -0.8271,
+      "direction": "DOWN",
+      "as_of": "2026-12-15",
       "unit": "円",
       "display_decimals": 0,
       "source": "YFINANCE_REFERENCE",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 58860.429688
-        },
         {
           "date": "2026-11-18",
           "value": 59024.28125
@@ -99,6 +95,10 @@
         {
           "date": "2026-12-14",
           "value": 58683.558594
+        },
+        {
+          "date": "2026-12-15",
+          "value": 58198.210938
         }
       ]
     },
@@ -106,7 +106,7 @@
       "market_id": "TOPIX",
       "ticker": "998405.T",
       "name": "TOPIX",
-      "status": "OK",
+      "status": "STALE",
       "value": 3815.36,
       "change_pct": 0.9557,
       "direction": "UP",
@@ -115,10 +115,6 @@
       "display_decimals": 2,
       "source": "YAHOO_JAPAN_HISTORY",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 3840.02
-        },
         {
           "date": "2026-11-18",
           "value": 3824.0
@@ -198,18 +194,14 @@
       "ticker": "JPY=X",
       "name": "USD/JPY",
       "status": "OK",
-      "value": 161.757004,
-      "change_pct": 0.1219,
+      "value": 161.832001,
+      "change_pct": 0.2614,
       "direction": "UP",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "unit": "円/USD",
       "display_decimals": 2,
       "source": "YFINANCE_REFERENCE",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 159.522995
-        },
         {
           "date": "2026-11-18",
           "value": 159.503998
@@ -284,22 +276,26 @@
         },
         {
           "date": "2026-12-14",
-          "value": 161.757004
+          "value": 161.410004
+        },
+        {
+          "date": "2026-12-15",
+          "value": 161.832001
         }
       ]
     }
   ],
-  "updated_at": "2026-12-14T23:23:53.912296+09:00",
-  "market_checked_at": "2026-12-14T23:23:53.912296+09:00",
-  "next_recheck_at": "2026-12-15T15:45:00+09:00",
+  "updated_at": "2026-12-15T16:46:07.834609+09:00",
+  "market_checked_at": "2026-12-15T16:46:07.834609+09:00",
+  "next_recheck_at": "2026-12-16T15:45:00+09:00",
   "next_recheck_kind": "PRIMARY",
-  "backup_recheck_at": "2026-12-15T16:15:00+09:00",
+  "backup_recheck_at": "2026-12-16T16:15:00+09:00",
   "market_message": "Shadow Run。独立Source Adapterで照合を試行しますが、Production Source Contractには未接続のため正式売買判断には使用しません。",
   "shadow_validation": {
-    "run_count": 50,
-    "security_check_count": 257,
-    "source_fetch_rate": 0.9961,
-    "ohlcv_match_rate": 0.9688,
+    "run_count": 51,
+    "security_check_count": 262,
+    "source_fetch_rate": 0.9962,
+    "ohlcv_match_rate": 0.9655,
     "decision_sample_count": 0,
     "decision_match_rate": null,
     "production_candidate": false,
@@ -413,7 +409,7 @@
       "ticker": "6841.T",
       "code": "6841",
       "name": "横河電機",
-      "price": 4478.0,
+      "price": 4421.0,
       "formal_decision": "WAIT",
       "shadow_action": "WAIT",
       "confidence": "NOT_AVAILABLE",
@@ -421,81 +417,81 @@
       "secondary_state": "REVERSAL_WATCH",
       "outlook": {
         "1": {
-          "direction": "NEUTRAL",
-          "score": 1.0,
-          "confidence": "LOW",
+          "direction": "DOWN",
+          "score": -19.0,
+          "confidence": "MEDIUM",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.54,
-            "historical_up_share_pct": 37.5,
-            "note": "過去類似局面の割合であり将来確率ではありません"
-          }
-        },
-        "3": {
-          "direction": "NEUTRAL",
-          "score": 3.8,
-          "confidence": "LOW",
-          "analog": {
-            "sample_count": 40,
-            "median_return_pct": -0.78,
+            "median_return_pct": -0.6,
             "historical_up_share_pct": 40.0,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
-        "5": {
-          "direction": "NEUTRAL",
-          "score": -0.8,
-          "confidence": "LOW",
+        "3": {
+          "direction": "DOWN",
+          "score": -21.2,
+          "confidence": "MEDIUM",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.11,
+            "median_return_pct": -0.43,
+            "historical_up_share_pct": 42.5,
+            "note": "過去類似局面の割合であり将来確率ではありません"
+          }
+        },
+        "5": {
+          "direction": "DOWN",
+          "score": -25.8,
+          "confidence": "MEDIUM",
+          "analog": {
+            "sample_count": 40,
+            "median_return_pct": 0.08,
             "historical_up_share_pct": 50.0,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "14": {
           "direction": "NEUTRAL",
-          "score": 13.0,
+          "score": -7.0,
           "confidence": "LOW",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.18,
+            "median_return_pct": -0.99,
             "historical_up_share_pct": 47.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         }
       },
       "technical": {
-        "ma5": 4450.2,
-        "ma25": 4306.36,
-        "ma75": 4548.63,
-        "ma25_slope5_pct": 0.635,
-        "ma75_slope5_pct": -1.126,
-        "rsi14": 55.18,
-        "macd": 17.693,
-        "macd_signal": -13.278,
-        "macd_hist": 30.971,
+        "ma5": 4452.0,
+        "ma25": 4324.36,
+        "ma75": 4539.56,
+        "ma25_slope5_pct": 1.207,
+        "ma75_slope5_pct": -0.983,
+        "rsi14": 52.02,
+        "macd": 18.32,
+        "macd_signal": -6.958,
+        "macd_hist": 25.278,
         "macd_state": "WEAKENING",
         "macd_cross_state": "GC_ACTIVE",
-        "volume_ratio20": 0.55,
-        "ichimoku_tenkan": 4415.5,
-        "ichimoku_kijun": 4138.0,
+        "volume_ratio20": 0.758,
+        "ichimoku_tenkan": 4416.0,
+        "ichimoku_kijun": 4247.5,
         "price_structure": "HIGHER_LOW"
       },
       "weekly_trend": "UP",
       "levels": {
         "supports": [
-          4452.0,
-          4323.0
+          4322.33,
+          4255.75
         ],
         "resistances": [
-          4489.5,
-          4571.0
+          4446.67,
+          4489.5
         ],
         "method": "confirmed_pivot_2x2_atr_cluster",
-        "cluster_width": 40.05,
-        "support_1": 4452.0,
-        "resistance_1": 4489.5
+        "cluster_width": 39.62,
+        "support_1": 4322.33,
+        "resistance_1": 4446.67
       },
       "reason_summary": "独立Source Contract未確定のため正式判断には使用しません",
       "next_conditions": [
@@ -531,11 +527,11 @@
           "volume": 0.0
         }
       },
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "audit_context": {
         "schema_version": "1.0",
-        "run_id": "RUN_20261214_1700",
-        "as_of": "2026-12-14",
+        "run_id": "RUN_20261215_1700",
+        "as_of": "2026-12-15",
         "security_id": "SEC_JP_6841",
         "conditions_source": "decision.next_conditions",
         "conditions_state": "RECORDED",
@@ -586,7 +582,7 @@
         "source": "EDINET",
         "mode": "SHADOW_DISPLAY_ONLY",
         "analysis_use": "DISPLAY_ONLY",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "refresh_status": "NO_NEW_FILING",
         "document_id": "S100ZBVQ",
         "submitted_at": "2026-11-05 15:30",
@@ -789,7 +785,7 @@
       "ticker": "6954.T",
       "code": "6954",
       "name": "ファナック",
-      "price": 5528.0,
+      "price": 5465.0,
       "formal_decision": "WAIT",
       "shadow_action": "HOLD",
       "confidence": "NOT_AVAILABLE",
@@ -802,7 +798,7 @@
           "confidence": "MEDIUM",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": 0.46,
+            "median_return_pct": 0.27,
             "historical_up_share_pct": 52.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
@@ -813,19 +809,19 @@
           "confidence": "MEDIUM",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": 0.01,
-            "historical_up_share_pct": 50.0,
+            "median_return_pct": -0.8,
+            "historical_up_share_pct": 45.0,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "5": {
           "direction": "DOWN",
           "score": -25.8,
-          "confidence": "HIGH",
+          "confidence": "MEDIUM",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.69,
-            "historical_up_share_pct": 45.0,
+            "median_return_pct": -1.0,
+            "historical_up_share_pct": 47.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
@@ -835,25 +831,25 @@
           "confidence": "LOW",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.3,
-            "historical_up_share_pct": 47.5,
+            "median_return_pct": 0.61,
+            "historical_up_share_pct": 52.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         }
       },
       "technical": {
-        "ma5": 5575.8,
-        "ma25": 5437.12,
-        "ma75": 5742.09,
-        "ma25_slope5_pct": -0.05,
-        "ma75_slope5_pct": -0.725,
-        "rsi14": 49.96,
-        "macd": -4.297,
-        "macd_signal": -32.325,
-        "macd_hist": 28.028,
+        "ma5": 5533.8,
+        "ma25": 5442.16,
+        "ma75": 5734.27,
+        "ma25_slope5_pct": 0.064,
+        "ma75_slope5_pct": -0.666,
+        "rsi14": 48.06,
+        "macd": -8.492,
+        "macd_signal": -27.558,
+        "macd_hist": 19.066,
         "macd_state": "WEAKENING",
         "macd_cross_state": "GC_ACTIVE",
-        "volume_ratio20": 0.6,
+        "volume_ratio20": 0.695,
         "ichimoku_tenkan": 5591.5,
         "ichimoku_kijun": 5427.5,
         "price_structure": "DOWNTREND"
@@ -861,17 +857,17 @@
       "weekly_trend": "UP",
       "levels": {
         "supports": [
-          5443.33,
-          5343.22
+          5425.25,
+          5343.0
         ],
         "resistances": [
-          5598.92,
-          5717.0
+          5522.1,
+          5637.0
         ],
         "method": "confirmed_pivot_2x2_atr_cluster",
-        "cluster_width": 64.97,
-        "support_1": 5443.33,
-        "resistance_1": 5598.92
+        "cluster_width": 60.04,
+        "support_1": 5425.25,
+        "resistance_1": 5522.1
       },
       "reason_summary": "独立Source Contract未確定のため正式判断には使用しません",
       "next_conditions": [
@@ -907,11 +903,11 @@
           "volume": 0.0
         }
       },
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "audit_context": {
         "schema_version": "1.0",
-        "run_id": "RUN_20261214_1700",
-        "as_of": "2026-12-14",
+        "run_id": "RUN_20261215_1700",
+        "as_of": "2026-12-15",
         "security_id": "SEC_JP_6954",
         "conditions_source": "decision.next_conditions",
         "conditions_state": "RECORDED",
@@ -956,7 +952,7 @@
         "source": "EDINET",
         "mode": "SHADOW_DISPLAY_ONLY",
         "analysis_use": "DISPLAY_ONLY",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "refresh_status": "NO_NEW_FILING",
         "document_id": "S100ZDE2",
         "submitted_at": "2026-11-11 13:50",
@@ -1177,7 +1173,7 @@
       "ticker": "3038.T",
       "code": "3038",
       "name": "神戸物産",
-      "price": 2798.0,
+      "price": 2855.0,
       "formal_decision": "WAIT",
       "shadow_action": "HOLD",
       "confidence": "NOT_AVAILABLE",
@@ -1185,81 +1181,81 @@
       "secondary_state": "EVENT_REVIEW",
       "outlook": {
         "1": {
-          "direction": "NEUTRAL",
-          "score": 9.5,
+          "direction": "UP",
+          "score": 30.5,
           "confidence": "LOW",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.1,
-            "historical_up_share_pct": 45.0,
+            "median_return_pct": -0.13,
+            "historical_up_share_pct": 42.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "3": {
-          "direction": "NEUTRAL",
-          "score": 1.8,
+          "direction": "UP",
+          "score": 18.8,
           "confidence": "LOW",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.28,
-            "historical_up_share_pct": 42.5,
+            "median_return_pct": -0.09,
+            "historical_up_share_pct": 45.0,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "5": {
           "direction": "NEUTRAL",
-          "score": -13.8,
+          "score": -1.2,
           "confidence": "LOW",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": 0.0,
-            "historical_up_share_pct": 47.5,
+            "median_return_pct": -0.03,
+            "historical_up_share_pct": 45.0,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "14": {
-          "direction": "STRONG_DOWN",
-          "score": -46.0,
+          "direction": "DOWN",
+          "score": -39.8,
           "confidence": "LOW",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": 2.31,
-            "historical_up_share_pct": 65.0,
+            "median_return_pct": 1.04,
+            "historical_up_share_pct": 60.0,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         }
       },
       "technical": {
-        "ma5": 2777.8,
-        "ma25": 2947.26,
-        "ma75": 2964.36,
-        "ma25_slope5_pct": -1.568,
-        "ma75_slope5_pct": -0.021,
-        "rsi14": 42.29,
-        "macd": -68.14,
-        "macd_signal": -63.951,
-        "macd_hist": -4.19,
-        "macd_state": "IMPROVING",
-        "macd_cross_state": "DC_ACTIVE",
-        "volume_ratio20": 0.798,
-        "ichimoku_tenkan": 2741.5,
+        "ma5": 2801.7,
+        "ma25": 2934.78,
+        "ma75": 2964.77,
+        "ma25_slope5_pct": -1.725,
+        "ma75_slope5_pct": 0.011,
+        "rsi14": 47.51,
+        "macd": -59.902,
+        "macd_signal": -63.141,
+        "macd_hist": 3.239,
+        "macd_state": "BULLISH",
+        "macd_cross_state": "GC_NEW",
+        "volume_ratio20": 1.99,
+        "ichimoku_tenkan": 2809.5,
         "ichimoku_kijun": 2959.5,
         "price_structure": "RANGE"
       },
       "weekly_trend": "DOWN",
       "levels": {
         "supports": [
-          2784.38,
-          2755.58
+          2834.2,
+          2780.4
         ],
         "resistances": [
-          2834.57,
-          2891.11
+          2891.11,
+          2949.67
         ],
         "method": "confirmed_pivot_2x2_atr_cluster",
-        "cluster_width": 23.6,
-        "support_1": 2784.38,
-        "resistance_1": 2834.57
+        "cluster_width": 25.03,
+        "support_1": 2834.2,
+        "resistance_1": 2891.11
       },
       "reason_summary": "独立Source Contract未確定のため正式判断には使用しません",
       "next_conditions": [],
@@ -1268,25 +1264,25 @@
         "価格構造",
         "MACD"
       ],
-      "data_quality": "PROVISIONAL",
-      "source_gate_reason": "SHADOW_SOURCE_MATCH",
+      "data_quality": "HOLD",
+      "source_gate_reason": "HIGH_MISMATCH",
       "source_evidence": {
         "primary": "YFINANCE_REFERENCE",
         "independent": "KABUTAN",
-        "crosscheck_match": true,
+        "crosscheck_match": false,
         "diffs": {
           "open": 0.0,
-          "high": 0.0,
+          "high": 1.5,
           "low": 0.0,
           "close": 0.0,
           "volume": 0.0
         }
       },
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "audit_context": {
         "schema_version": "1.0",
-        "run_id": "RUN_20261214_1700",
-        "as_of": "2026-12-14",
+        "run_id": "RUN_20261215_1700",
+        "as_of": "2026-12-15",
         "security_id": "SEC_JP_3038",
         "conditions_source": "decision.next_conditions",
         "conditions_state": "EMPTY",
@@ -1312,7 +1308,7 @@
         "source": "EDINET",
         "mode": "SHADOW_DISPLAY_ONLY",
         "analysis_use": "DISPLAY_ONLY",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "refresh_status": "NO_NEW_FILING",
         "submitted_at": "2026-06-15 15:09",
         "period_start": "2025-11-01",
@@ -1465,7 +1461,7 @@
       "ticker": "9432.T",
       "code": "9432",
       "name": "NTT",
-      "price": 176.6,
+      "price": 175.5,
       "formal_decision": "WAIT",
       "shadow_action": "HOLD",
       "confidence": "NOT_AVAILABLE",
@@ -1473,65 +1469,65 @@
       "secondary_state": "SELL_WATCH",
       "outlook": {
         "1": {
-          "direction": "STRONG_UP",
-          "score": 55.2,
+          "direction": "DOWN",
+          "score": -19.0,
           "confidence": "LOW",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.76,
-            "historical_up_share_pct": 30.0,
+            "median_return_pct": 0.13,
+            "historical_up_share_pct": 57.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "3": {
-          "direction": "STRONG_UP",
-          "score": 50.2,
+          "direction": "DOWN",
+          "score": -21.2,
           "confidence": "LOW",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.25,
-            "historical_up_share_pct": 37.5,
+            "median_return_pct": 0.39,
+            "historical_up_share_pct": 67.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "5": {
-          "direction": "UP",
-          "score": 30.2,
-          "confidence": "MEDIUM",
+          "direction": "DOWN",
+          "score": -25.8,
+          "confidence": "LOW",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.27,
-            "historical_up_share_pct": 47.5,
+            "median_return_pct": 0.45,
+            "historical_up_share_pct": 65.0,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "14": {
-          "direction": "UP",
-          "score": 28.5,
-          "confidence": "MEDIUM",
+          "direction": "NEUTRAL",
+          "score": -7.0,
+          "confidence": "LOW",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": 0.54,
-            "historical_up_share_pct": 52.5,
+            "median_return_pct": 0.9,
+            "historical_up_share_pct": 72.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         }
       },
       "technical": {
-        "ma5": 175.26,
-        "ma25": 169.73,
-        "ma75": 171.74,
-        "ma25_slope5_pct": 0.937,
-        "ma75_slope5_pct": 0.527,
-        "rsi14": 64.25,
-        "macd": 1.624,
-        "macd_signal": 0.701,
-        "macd_hist": 0.923,
-        "macd_state": "BULLISH",
+        "ma5": 175.68,
+        "ma25": 170.14,
+        "ma75": 171.86,
+        "ma25_slope5_pct": 1.18,
+        "ma75_slope5_pct": 0.504,
+        "rsi14": 60.62,
+        "macd": 1.7,
+        "macd_signal": 0.901,
+        "macd_hist": 0.799,
+        "macd_state": "WEAKENING",
         "macd_cross_state": "GC_ACTIVE",
-        "volume_ratio20": 0.839,
+        "volume_ratio20": 0.896,
         "ichimoku_tenkan": 171.8,
-        "ichimoku_kijun": 168.8,
+        "ichimoku_kijun": 169.85,
         "price_structure": "HIGHER_LOW"
       },
       "weekly_trend": "UP",
@@ -1541,13 +1537,13 @@
           171.35
         ],
         "resistances": [
-          176.9,
-          177.9
+          176.0,
+          176.9
         ],
         "method": "confirmed_pivot_2x2_atr_cluster",
         "cluster_width": 0.9,
         "support_1": 172.57,
-        "resistance_1": 176.9
+        "resistance_1": 176.0
       },
       "reason_summary": "独立Source Contract未確定のため正式判断には使用しません",
       "next_conditions": [
@@ -1589,11 +1585,11 @@
           "volume": 0.0
         }
       },
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "audit_context": {
         "schema_version": "1.0",
-        "run_id": "RUN_20261214_1700",
-        "as_of": "2026-12-14",
+        "run_id": "RUN_20261215_1700",
+        "as_of": "2026-12-15",
         "security_id": "SEC_JP_9432",
         "conditions_source": "decision.next_conditions",
         "conditions_state": "RECORDED",
@@ -1638,7 +1634,7 @@
         "source": "EDINET",
         "mode": "SHADOW_DISPLAY_ONLY",
         "analysis_use": "DISPLAY_ONLY",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "refresh_status": "NO_NEW_FILING",
         "document_id": "S100ZCGQ",
         "submitted_at": "2026-11-06 15:37",
@@ -1833,89 +1829,89 @@
       "ticker": "1812.T",
       "code": "1812",
       "name": "鹿島建設",
-      "price": 4941.0,
+      "price": 4749.0,
       "formal_decision": "WAIT",
       "shadow_action": "HOLD",
       "confidence": "NOT_AVAILABLE",
-      "reference_signal": "MOMENTUM_IMPROVING",
+      "reference_signal": "NEUTRAL",
       "secondary_state": "ADD_WAIT",
       "outlook": {
         "1": {
-          "direction": "STRONG_UP",
-          "score": 50.2,
-          "confidence": "LOW",
+          "direction": "STRONG_DOWN",
+          "score": -44.0,
+          "confidence": "MEDIUM",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -0.57,
-            "historical_up_share_pct": 42.5,
+            "median_return_pct": -0.73,
+            "historical_up_share_pct": 40.0,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "3": {
-          "direction": "STRONG_UP",
-          "score": 45.2,
-          "confidence": "LOW",
+          "direction": "STRONG_DOWN",
+          "score": -51.2,
+          "confidence": "MEDIUM",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -1.36,
-            "historical_up_share_pct": 30.0,
+            "median_return_pct": -0.59,
+            "historical_up_share_pct": 42.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "5": {
-          "direction": "UP",
-          "score": 25.2,
-          "confidence": "LOW",
+          "direction": "STRONG_DOWN",
+          "score": -55.8,
+          "confidence": "HIGH",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -1.85,
-            "historical_up_share_pct": 32.5,
+            "median_return_pct": -0.96,
+            "historical_up_share_pct": 42.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         },
         "14": {
-          "direction": "NEUTRAL",
-          "score": 3.5,
-          "confidence": "LOW",
+          "direction": "STRONG_DOWN",
+          "score": -52.0,
+          "confidence": "HIGH",
           "analog": {
             "sample_count": 40,
-            "median_return_pct": -1.45,
-            "historical_up_share_pct": 40.0,
+            "median_return_pct": -1.0,
+            "historical_up_share_pct": 42.5,
             "note": "過去類似局面の割合であり将来確率ではありません"
           }
         }
       },
       "technical": {
-        "ma5": 4790.4,
-        "ma25": 4751.68,
-        "ma75": 4813.44,
-        "ma25_slope5_pct": 0.474,
-        "ma75_slope5_pct": -0.058,
-        "rsi14": 57.84,
-        "macd": 17.764,
-        "macd_signal": -4.448,
-        "macd_hist": 22.213,
-        "macd_state": "BULLISH",
+        "ma5": 4805.2,
+        "ma25": 4754.64,
+        "ma75": 4812.35,
+        "ma25_slope5_pct": 0.582,
+        "ma75_slope5_pct": 0.004,
+        "rsi14": 49.56,
+        "macd": 14.116,
+        "macd_signal": -0.735,
+        "macd_hist": 14.852,
+        "macd_state": "WEAKENING",
         "macd_cross_state": "GC_ACTIVE",
-        "volume_ratio20": 0.903,
+        "volume_ratio20": 1.182,
         "ichimoku_tenkan": 4777.0,
         "ichimoku_kijun": 4753.0,
-        "price_structure": "RANGE"
+        "price_structure": "DOWNTREND"
       },
       "weekly_trend": "NEUTRAL",
       "levels": {
         "supports": [
-          4849.33,
-          4775.33
+          4692.33,
+          4621.0
         ],
         "resistances": [
-          4954.0,
-          5049.0
+          4782.0,
+          4900.5
         ],
         "method": "confirmed_pivot_2x2_atr_cluster",
         "cluster_width": 45.54,
-        "support_1": 4849.33,
-        "resistance_1": 4954.0
+        "support_1": 4692.33,
+        "resistance_1": 4782.0
       },
       "reason_summary": "独立Source Contract未確定のため正式判断には使用しません",
       "next_conditions": [
@@ -1923,12 +1919,6 @@
           "label": "主要抵抗帯を回復",
           "status": "PENDING",
           "required": true,
-          "purpose": "ADD"
-        },
-        {
-          "label": "出来高20日平均以上",
-          "status": "PENDING",
-          "required": false,
           "purpose": "ADD"
         }
       ],
@@ -1951,11 +1941,11 @@
           "volume": 0.0
         }
       },
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "audit_context": {
         "schema_version": "1.0",
-        "run_id": "RUN_20261214_1700",
-        "as_of": "2026-12-14",
+        "run_id": "RUN_20261215_1700",
+        "as_of": "2026-12-15",
         "security_id": "SEC_JP_1812",
         "conditions_source": "decision.next_conditions",
         "conditions_state": "RECORDED",
@@ -1978,7 +1968,7 @@
           },
           {
             "label": "出来高20日平均以上",
-            "status": "PENDING",
+            "status": "PASS",
             "required": false,
             "purpose": "ADD"
           }
@@ -2000,7 +1990,7 @@
         "source": "EDINET",
         "mode": "SHADOW_DISPLAY_ONLY",
         "analysis_use": "DISPLAY_ONLY",
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-15",
         "refresh_status": "NO_NEW_FILING",
         "document_id": "S100ZDXJ",
         "submitted_at": "2026-11-12 10:37",
