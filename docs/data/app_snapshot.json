@@ -5,11 +5,11 @@
   "analytics_version": "1.2.0-shadow",
   "decision_mode": "SHADOW",
   "run_id": "RUN_20261215_1700",
-  "run_status": "SHADOW_PARTIAL",
+  "run_status": "SHADOW_COMMITTED",
   "latest_decision_run_id": "RUN_20261215_1700",
   "latest_decision_as_of": "2026-12-15",
   "market_run_id": "RUN_20261215_1700",
-  "market_run_status": "SHADOW_PARTIAL",
+  "market_run_status": "SHADOW_COMMITTED",
   "market_environment": [
     {
       "market_id": "NIKKEI225",
@@ -106,11 +106,11 @@
       "market_id": "TOPIX",
       "ticker": "998405.T",
       "name": "TOPIX",
-      "status": "STALE",
-      "value": 3815.36,
-      "change_pct": 0.9557,
-      "direction": "UP",
-      "as_of": "2026-12-14",
+      "status": "OK",
+      "value": 3785.84,
+      "change_pct": -0.7737,
+      "direction": "DOWN",
+      "as_of": "2026-12-15",
       "unit": "",
       "display_decimals": 2,
       "source": "YAHOO_JAPAN_HISTORY",
@@ -186,6 +186,10 @@
         {
           "date": "2026-12-14",
           "value": 3815.36
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3785.84
         }
       ]
     },
@@ -194,8 +198,8 @@
       "ticker": "JPY=X",
       "name": "USD/JPY",
       "status": "OK",
-      "value": 161.832001,
-      "change_pct": 0.2614,
+      "value": 161.878998,
+      "change_pct": 0.2906,
       "direction": "UP",
       "as_of": "2026-12-15",
       "unit": "円/USD",
@@ -280,13 +284,13 @@
         },
         {
           "date": "2026-12-15",
-          "value": 161.832001
+          "value": 161.878998
         }
       ]
     }
   ],
-  "updated_at": "2026-12-15T16:46:07.834609+09:00",
-  "market_checked_at": "2026-12-15T16:46:07.834609+09:00",
+  "updated_at": "2026-12-15T19:08:37.051549+09:00",
+  "market_checked_at": "2026-12-15T19:08:37.051549+09:00",
   "next_recheck_at": "2026-12-16T15:45:00+09:00",
   "next_recheck_kind": "PRIMARY",
   "backup_recheck_at": "2026-12-16T16:15:00+09:00",
@@ -295,7 +299,7 @@
     "run_count": 51,
     "security_check_count": 262,
     "source_fetch_rate": 0.9962,
-    "ohlcv_match_rate": 0.9655,
+    "ohlcv_match_rate": 0.9693,
     "decision_sample_count": 0,
     "decision_match_rate": null,
     "production_candidate": false,
@@ -1238,7 +1242,7 @@
         "macd_state": "BULLISH",
         "macd_cross_state": "GC_NEW",
         "volume_ratio20": 1.99,
-        "ichimoku_tenkan": 2809.5,
+        "ichimoku_tenkan": 2810.25,
         "ichimoku_kijun": 2959.5,
         "price_structure": "RANGE"
       },
@@ -1253,7 +1257,7 @@
           2949.67
         ],
         "method": "confirmed_pivot_2x2_atr_cluster",
-        "cluster_width": 25.03,
+        "cluster_width": 25.06,
         "support_1": 2834.2,
         "resistance_1": 2891.11
       },
@@ -1264,15 +1268,15 @@
         "価格構造",
         "MACD"
       ],
-      "data_quality": "HOLD",
-      "source_gate_reason": "HIGH_MISMATCH",
+      "data_quality": "PROVISIONAL",
+      "source_gate_reason": "SHADOW_SOURCE_MATCH",
       "source_evidence": {
         "primary": "YFINANCE_REFERENCE",
         "independent": "KABUTAN",
-        "crosscheck_match": false,
+        "crosscheck_match": true,
         "diffs": {
           "open": 0.0,
-          "high": 1.5,
+          "high": 0.0,
           "low": 0.0,
           "close": 0.0,
           "volume": 0.0
