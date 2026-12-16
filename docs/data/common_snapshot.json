@@ -25,7 +25,7 @@
       "subject_type": "SECURITY",
       "subject_label": "横河電機",
       "ticker": "6841.T",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -84,7 +84,7 @@
       "subject_type": "SECURITY",
       "subject_label": "ファナック",
       "ticker": "6954.T",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -103,15 +103,6 @@
           "id": null,
           "category": "TECHNICAL",
           "label": "6,000円回復",
-          "status": "PENDING",
-          "impact": "NEUTRAL",
-          "required": true,
-          "purpose": "ADD"
-        },
-        {
-          "id": null,
-          "category": "TECHNICAL",
-          "label": "MACD改善",
           "status": "PENDING",
           "impact": "NEUTRAL",
           "required": true,
@@ -135,11 +126,6 @@
           "target_action": "ADD",
           "label": "6,000円回復",
           "priority": 1
-        },
-        {
-          "target_action": "ADD",
-          "label": "MACD改善",
-          "priority": 2
         }
       ]
     },
@@ -148,7 +134,7 @@
       "subject_type": "SECURITY",
       "subject_label": "神戸物産",
       "ticker": "3038.T",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -182,7 +168,7 @@
       "subject_type": "SECURITY",
       "subject_label": "NTT",
       "ticker": "9432.T",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -260,7 +246,7 @@
       "subject_type": "SECURITY",
       "subject_label": "鹿島建設",
       "ticker": "1812.T",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -282,6 +268,15 @@
           "status": "PENDING",
           "impact": "NEUTRAL",
           "required": true,
+          "purpose": "ADD"
+        },
+        {
+          "id": null,
+          "category": "TECHNICAL",
+          "label": "出来高20日平均以上",
+          "status": "PENDING",
+          "impact": "NEUTRAL",
+          "required": false,
           "purpose": "ADD"
         }
       ],
@@ -307,7 +302,7 @@
     }
   ],
   "timestamps": {
-    "market_as_of": "2026-12-15",
-    "calculated_at": "2026-12-15T20:26:48.524720+09:00"
+    "market_as_of": "2026-12-16",
+    "calculated_at": "2026-12-16T15:58:28.821370+09:00"
   }
 }
