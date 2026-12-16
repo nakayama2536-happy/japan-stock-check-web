@@ -17,7 +17,7 @@
       "name": "日経平均",
       "status": "OK",
       "value": 58033.109375,
-      "change_pct": -1.1084,
+      "change_pct": -0.2837,
       "direction": "DOWN",
       "as_of": "2026-12-16",
       "unit": "円",
@@ -91,6 +91,10 @@
         {
           "date": "2026-12-14",
           "value": 58683.558594
+        },
+        {
+          "date": "2026-12-15",
+          "value": 58198.210938
         },
         {
           "date": "2026-12-16",
@@ -194,8 +198,8 @@
       "ticker": "JPY=X",
       "name": "USD/JPY",
       "status": "OK",
-      "value": 162.039001,
-      "change_pct": 0.1712,
+      "value": 162.076996,
+      "change_pct": 0.1947,
       "direction": "UP",
       "as_of": "2026-12-16",
       "unit": "円/USD",
@@ -280,13 +284,13 @@
         },
         {
           "date": "2026-12-16",
-          "value": 162.039001
+          "value": 162.076996
         }
       ]
     }
   ],
-  "updated_at": "2026-12-16T20:47:31.487755+09:00",
-  "market_checked_at": "2026-12-16T20:47:31.487755+09:00",
+  "updated_at": "2026-12-16T22:31:51.481280+09:00",
+  "market_checked_at": "2026-12-16T22:31:51.481280+09:00",
   "next_recheck_at": "2026-12-17T15:45:00+09:00",
   "next_recheck_kind": "PRIMARY",
   "backup_recheck_at": "2026-12-17T16:15:00+09:00",
