@@ -25,11 +25,11 @@
       "subject_type": "SECURITY",
       "subject_label": "横河電機",
       "ticker": "6841.T",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
-      "analysis_action": "BUY",
+      "analysis_action": "WAIT",
       "formal_action": null,
       "monitor": {
         "state": "WATCH",
@@ -48,6 +48,15 @@
           "impact": "NEUTRAL",
           "required": false,
           "purpose": "ENTRY"
+        },
+        {
+          "id": null,
+          "category": "TECHNICAL",
+          "label": "MACD改善",
+          "status": "PENDING",
+          "impact": "NEUTRAL",
+          "required": true,
+          "purpose": "ENTRY"
         }
       ],
       "risk_conditions": [],
@@ -62,14 +71,20 @@
           "purpose": null
         }
       ],
-      "change_conditions": []
+      "change_conditions": [
+        {
+          "target_action": "BUY",
+          "label": "MACD改善",
+          "priority": 1
+        }
+      ]
     },
     {
       "subject_id": "SEC_JP_6954",
       "subject_type": "SECURITY",
       "subject_label": "ファナック",
       "ticker": "6954.T",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -119,7 +134,7 @@
       "subject_type": "SECURITY",
       "subject_label": "神戸物産",
       "ticker": "3038.T",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -153,7 +168,7 @@
       "subject_type": "SECURITY",
       "subject_label": "NTT",
       "ticker": "9432.T",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -180,6 +195,15 @@
         {
           "id": null,
           "category": "TECHNICAL",
+          "label": "終値で転換線割れ",
+          "status": "PENDING",
+          "impact": "NEUTRAL",
+          "required": true,
+          "purpose": "REDUCE"
+        },
+        {
+          "id": null,
+          "category": "TECHNICAL",
           "label": "価格構造悪化",
           "status": "PENDING",
           "impact": "NEUTRAL",
@@ -187,17 +211,7 @@
           "purpose": "REDUCE"
         }
       ],
-      "risk_conditions": [
-        {
-          "id": null,
-          "category": "TECHNICAL",
-          "label": "終値で転換線割れ",
-          "status": "WARN",
-          "impact": "NEGATIVE",
-          "required": true,
-          "purpose": "REDUCE"
-        }
-      ],
+      "risk_conditions": [],
       "blocking_conditions": [
         {
           "id": null,
@@ -217,8 +231,13 @@
         },
         {
           "target_action": "REDUCE",
-          "label": "価格構造悪化",
+          "label": "終値で転換線割れ",
           "priority": 2
+        },
+        {
+          "target_action": "REDUCE",
+          "label": "価格構造悪化",
+          "priority": 3
         }
       ]
     },
@@ -227,7 +246,7 @@
       "subject_type": "SECURITY",
       "subject_label": "鹿島建設",
       "ticker": "1812.T",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -249,15 +268,6 @@
           "status": "PENDING",
           "impact": "NEUTRAL",
           "required": true,
-          "purpose": "ADD"
-        },
-        {
-          "id": null,
-          "category": "TECHNICAL",
-          "label": "出来高20日平均以上",
-          "status": "PENDING",
-          "impact": "NEUTRAL",
-          "required": false,
           "purpose": "ADD"
         }
       ],
@@ -283,7 +293,7 @@
     }
   ],
   "timestamps": {
-    "market_as_of": "2026-12-17",
-    "calculated_at": "2026-12-17T23:18:54.983118+09:00"
+    "market_as_of": "2026-12-18",
+    "calculated_at": "2026-12-18T17:23:16.310750+09:00"
   }
 }
