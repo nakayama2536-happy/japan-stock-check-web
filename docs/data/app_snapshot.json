@@ -198,8 +198,8 @@
       "ticker": "JPY=X",
       "name": "USD/JPY",
       "status": "OK",
-      "value": 161.490005,
-      "change_pct": -0.4033,
+      "value": 161.453003,
+      "change_pct": -0.4262,
       "direction": "DOWN",
       "as_of": "2026-12-18",
       "unit": "円/USD",
@@ -284,13 +284,13 @@
         },
         {
           "date": "2026-12-18",
-          "value": 161.490005
+          "value": 161.453003
         }
       ]
     }
   ],
-  "updated_at": "2026-12-18T19:37:09.601404+09:00",
-  "market_checked_at": "2026-12-18T19:37:09.601404+09:00",
+  "updated_at": "2026-12-18T20:31:37.596469+09:00",
+  "market_checked_at": "2026-12-18T20:31:37.596469+09:00",
   "next_recheck_at": "2026-12-21T15:45:00+09:00",
   "next_recheck_kind": "PRIMARY",
   "backup_recheck_at": "2026-12-21T16:15:00+09:00",
