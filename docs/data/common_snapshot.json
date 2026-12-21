@@ -25,11 +25,11 @@
       "subject_type": "SECURITY",
       "subject_label": "横河電機",
       "ticker": "6841.T",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
-      "analysis_action": "WAIT",
+      "analysis_action": "BUY",
       "formal_action": null,
       "monitor": {
         "state": "WATCH",
@@ -48,15 +48,6 @@
           "impact": "NEUTRAL",
           "required": false,
           "purpose": "ENTRY"
-        },
-        {
-          "id": null,
-          "category": "TECHNICAL",
-          "label": "MACD改善",
-          "status": "PENDING",
-          "impact": "NEUTRAL",
-          "required": true,
-          "purpose": "ENTRY"
         }
       ],
       "risk_conditions": [],
@@ -71,44 +62,28 @@
           "purpose": null
         }
       ],
-      "change_conditions": [
-        {
-          "target_action": "BUY",
-          "label": "MACD改善",
-          "priority": 1
-        }
-      ]
+      "change_conditions": []
     },
     {
       "subject_id": "SEC_JP_6954",
       "subject_type": "SECURITY",
       "subject_label": "ファナック",
       "ticker": "6954.T",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
-      "analysis_action": "HOLD",
+      "analysis_action": "ADD",
       "formal_action": null,
       "monitor": {
-        "state": "WATCH",
-        "target_action": "ADD"
+        "state": null,
+        "target_action": null
       },
-      "strategy_action": "ADD_WAIT",
+      "strategy_action": "ADD_READY",
       "reason_summary": [
         "独立Source Contract未確定のため正式判断には使用しません"
       ],
-      "pending_conditions": [
-        {
-          "id": null,
-          "category": "TECHNICAL",
-          "label": "6,000円回復",
-          "status": "PENDING",
-          "impact": "NEUTRAL",
-          "required": true,
-          "purpose": "ADD"
-        }
-      ],
+      "pending_conditions": [],
       "risk_conditions": [],
       "blocking_conditions": [
         {
@@ -121,20 +96,14 @@
           "purpose": null
         }
       ],
-      "change_conditions": [
-        {
-          "target_action": "ADD",
-          "label": "6,000円回復",
-          "priority": 1
-        }
-      ]
+      "change_conditions": []
     },
     {
       "subject_id": "SEC_JP_3038",
       "subject_type": "SECURITY",
       "subject_label": "神戸物産",
       "ticker": "3038.T",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -168,7 +137,7 @@
       "subject_type": "SECURITY",
       "subject_label": "NTT",
       "ticker": "9432.T",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -246,7 +215,7 @@
       "subject_type": "SECURITY",
       "subject_label": "鹿島建設",
       "ticker": "1812.T",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "mode": "SHADOW",
       "phase": "DECISION",
       "eligibility": "NOT_ELIGIBLE",
@@ -268,6 +237,15 @@
           "status": "PENDING",
           "impact": "NEUTRAL",
           "required": true,
+          "purpose": "ADD"
+        },
+        {
+          "id": null,
+          "category": "TECHNICAL",
+          "label": "出来高20日平均以上",
+          "status": "PENDING",
+          "impact": "NEUTRAL",
+          "required": false,
           "purpose": "ADD"
         }
       ],
@@ -293,7 +271,7 @@
     }
   ],
   "timestamps": {
-    "market_as_of": "2026-12-18",
-    "calculated_at": "2026-12-18T22:49:42.826959+09:00"
+    "market_as_of": "2026-12-21",
+    "calculated_at": "2026-12-21T18:01:49.627290+09:00"
   }
 }
