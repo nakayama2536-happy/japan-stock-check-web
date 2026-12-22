@@ -5,11 +5,11 @@
   "analytics_version": "1.2.0-shadow",
   "decision_mode": "SHADOW",
   "run_id": "RUN_20261222_1700",
-  "run_status": "SHADOW_PARTIAL",
+  "run_status": "SHADOW_COMMITTED",
   "latest_decision_run_id": "RUN_20261222_1700",
   "latest_decision_as_of": "2026-12-22",
   "market_run_id": "RUN_20261222_1700",
-  "market_run_status": "SHADOW_PARTIAL",
+  "market_run_status": "SHADOW_COMMITTED",
   "market_environment": [
     {
       "market_id": "NIKKEI225",
@@ -202,9 +202,9 @@
       "ticker": "JPY=X",
       "name": "USD/JPY",
       "status": "OK",
-      "value": 161.619995,
-      "change_pct": -0.0439,
-      "direction": "FLAT",
+      "value": 161.403,
+      "change_pct": -0.1781,
+      "direction": "DOWN",
       "as_of": "2026-12-22",
       "unit": "円/USD",
       "display_decimals": 2,
@@ -288,22 +288,22 @@
         },
         {
           "date": "2026-12-22",
-          "value": 161.619995
+          "value": 161.403
         }
       ]
     }
   ],
-  "updated_at": "2026-12-22T15:49:08.997257+09:00",
-  "market_checked_at": "2026-12-22T15:49:08.997257+09:00",
-  "next_recheck_at": "2026-12-22T16:15:00+09:00",
-  "next_recheck_kind": "BACKUP",
-  "backup_recheck_at": null,
+  "updated_at": "2026-12-22T18:00:31.507768+09:00",
+  "market_checked_at": "2026-12-22T18:00:31.507768+09:00",
+  "next_recheck_at": "2026-12-23T15:45:00+09:00",
+  "next_recheck_kind": "PRIMARY",
+  "backup_recheck_at": "2026-12-23T16:15:00+09:00",
   "market_message": "Shadow Run。独立Source Adapterで照合を試行しますが、Production Source Contractには未接続のため正式売買判断には使用しません。",
   "shadow_validation": {
     "run_count": 56,
     "security_check_count": 287,
     "source_fetch_rate": 0.9965,
-    "ohlcv_match_rate": 0.9685,
+    "ohlcv_match_rate": 0.972,
     "decision_sample_count": 0,
     "decision_match_rate": null,
     "production_candidate": false,
@@ -878,18 +878,18 @@
         "現在の判断条件が翌営業日も維持されるか確認",
         "6,000円回復"
       ],
-      "data_quality": "HOLD",
-      "source_gate_reason": "CLOSE_MISMATCH",
+      "data_quality": "PROVISIONAL",
+      "source_gate_reason": "SHADOW_SOURCE_MATCH",
       "source_evidence": {
         "primary": "YFINANCE_REFERENCE",
         "independent": "MONEX_SCOUTER",
-        "crosscheck_match": false,
+        "crosscheck_match": true,
         "diffs": {
           "open": 0.0,
           "high": 0.0,
           "low": 0.0,
-          "close": 24.0,
-          "volume": 995200.0
+          "close": 0.0,
+          "volume": 0.0
         }
       },
       "as_of": "2026-12-22",
