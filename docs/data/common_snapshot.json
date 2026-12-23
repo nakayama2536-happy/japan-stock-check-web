@@ -10,12 +10,12 @@
     "state": "CONFIRMED"
   },
   "incident": {
-    "level": "BLOCKED",
+    "level": "WARNING",
     "error_codes": []
   },
   "data_quality": {
     "data_state": "FRESH",
-    "qc_state": "FAIL",
+    "qc_state": "WARN",
     "completeness_pct": null
   },
   "decision_scope": "MULTI",
@@ -114,7 +114,7 @@
         {
           "id": null,
           "category": "DATA_QUALITY",
-          "label": "Source照合不一致: LOW_MISMATCH",
+          "label": "Production Source Contract未確定",
           "status": "BLOCKED",
           "impact": "BLOCKING",
           "required": true,
@@ -303,6 +303,6 @@
   ],
   "timestamps": {
     "market_as_of": "2026-12-23",
-    "calculated_at": "2026-12-23T20:16:23.958375+09:00"
+    "calculated_at": "2026-12-23T20:32:11.801364+09:00"
   }
 }
