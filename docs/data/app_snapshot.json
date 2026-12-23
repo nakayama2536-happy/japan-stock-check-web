@@ -5,11 +5,11 @@
   "analytics_version": "1.2.0-shadow",
   "decision_mode": "SHADOW",
   "run_id": "RUN_20261223_1700",
-  "run_status": "SHADOW_PARTIAL",
+  "run_status": "SHADOW_COMMITTED",
   "latest_decision_run_id": "RUN_20261223_1700",
   "latest_decision_as_of": "2026-12-23",
   "market_run_id": "RUN_20261223_1700",
-  "market_run_status": "SHADOW_PARTIAL",
+  "market_run_status": "SHADOW_COMMITTED",
   "market_environment": [
     {
       "market_id": "NIKKEI225",
@@ -202,8 +202,8 @@
       "ticker": "JPY=X",
       "name": "USD/JPY",
       "status": "OK",
-      "value": 161.785004,
-      "change_pct": 0.0575,
+      "value": 161.839996,
+      "change_pct": 0.0915,
       "direction": "UP",
       "as_of": "2026-12-23",
       "unit": "円/USD",
@@ -288,13 +288,13 @@
         },
         {
           "date": "2026-12-23",
-          "value": 161.785004
+          "value": 161.839996
         }
       ]
     }
   ],
-  "updated_at": "2026-12-23T21:35:14.374975+09:00",
-  "market_checked_at": "2026-12-23T21:35:14.374975+09:00",
+  "updated_at": "2026-12-23T23:23:29.742787+09:00",
+  "market_checked_at": "2026-12-23T23:23:29.742787+09:00",
   "next_recheck_at": "2026-12-24T15:45:00+09:00",
   "next_recheck_kind": "PRIMARY",
   "backup_recheck_at": "2026-12-24T16:15:00+09:00",
@@ -303,7 +303,7 @@
     "run_count": 57,
     "security_check_count": 292,
     "source_fetch_rate": 0.9966,
-    "ohlcv_match_rate": 0.9691,
+    "ohlcv_match_rate": 0.9725,
     "decision_sample_count": 0,
     "decision_match_rate": null,
     "production_candidate": false,
@@ -873,7 +873,7 @@
           6194.0
         ],
         "method": "confirmed_pivot_2x2_atr_cluster",
-        "cluster_width": 70.44,
+        "cluster_width": 70.46,
         "support_1": 6027.0,
         "resistance_1": 6068.75
       },
@@ -891,16 +891,16 @@
         "MACD改善",
         "6,000円回復"
       ],
-      "data_quality": "HOLD",
-      "source_gate_reason": "LOW_MISMATCH",
+      "data_quality": "PROVISIONAL",
+      "source_gate_reason": "SHADOW_SOURCE_MATCH",
       "source_evidence": {
         "primary": "YFINANCE_REFERENCE",
         "independent": "MONEX_SCOUTER",
-        "crosscheck_match": false,
+        "crosscheck_match": true,
         "diffs": {
           "open": 0.0,
           "high": 0.0,
-          "low": 1.0,
+          "low": 0.0,
           "close": 0.0,
           "volume": 0.0
         }
