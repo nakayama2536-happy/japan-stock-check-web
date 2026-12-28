@@ -110,11 +110,11 @@
       "market_id": "TOPIX",
       "ticker": "998405.T",
       "name": "TOPIX",
-      "status": "STALE",
-      "value": 3910.96,
-      "change_pct": -0.3661,
-      "direction": "DOWN",
-      "as_of": "2026-12-25",
+      "status": "OK",
+      "value": 3916.57,
+      "change_pct": 0.1434,
+      "direction": "UP",
+      "as_of": "2026-12-28",
       "unit": "",
       "display_decimals": 2,
       "source": "YAHOO_JAPAN_HISTORY",
@@ -194,6 +194,10 @@
         {
           "date": "2026-12-25",
           "value": 3910.96
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3916.57
         }
       ]
     },
@@ -202,8 +206,8 @@
       "ticker": "JPY=X",
       "name": "USD/JPY",
       "status": "OK",
-      "value": 162.470993,
-      "change_pct": 0.4091,
+      "value": 162.867996,
+      "change_pct": 0.6545,
       "direction": "UP",
       "as_of": "2026-12-28",
       "unit": "円/USD",
@@ -284,16 +288,16 @@
         },
         {
           "date": "2026-12-28",
-          "value": 162.470993
+          "value": 162.867996
         }
       ]
     }
   ],
-  "updated_at": "2026-12-28T15:51:06.620237+09:00",
-  "market_checked_at": "2026-12-28T15:51:06.620237+09:00",
-  "next_recheck_at": "2026-12-28T16:15:00+09:00",
-  "next_recheck_kind": "BACKUP",
-  "backup_recheck_at": null,
+  "updated_at": "2026-12-28T18:53:32.095405+09:00",
+  "market_checked_at": "2026-12-28T18:53:32.095405+09:00",
+  "next_recheck_at": "2026-12-29T15:45:00+09:00",
+  "next_recheck_kind": "PRIMARY",
+  "backup_recheck_at": "2026-12-29T16:15:00+09:00",
   "market_message": "Shadow Run。独立Source Adapterで照合を試行しますが、Production Source Contractには未接続のため正式売買判断には使用しません。",
   "shadow_validation": {
     "run_count": 60,
