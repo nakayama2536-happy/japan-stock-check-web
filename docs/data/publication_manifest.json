@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "market": "JAPAN",
-  "publication_id": "jp-762640502b48439ef400",
+  "publication_id": "jp-9316fb1b1d029f500fa3",
   "common_spec_version": "1.0-draft",
   "source_state": "READY",
   "files": [
@@ -10,8 +10,8 @@
       "path": "data/app_snapshot.json",
       "purpose": "market/security snapshot",
       "status": "OK",
-      "sha256": "2839803000e372468f0dd0d37e9ca21e2e39990c2411d76a69fa5b8f3f1e3135",
-      "bytes": 65456,
+      "sha256": "9a9911f33298fa50a0fb53ce413460d9dce89e9e2b4a4c758bb68341c3f0e616",
+      "bytes": 65455,
       "revision": null,
       "required_for_bundle": true,
       "as_of": "2026-12-28",
@@ -24,7 +24,7 @@
       "path": "data/common_snapshot.json",
       "purpose": "common decision semantics",
       "status": "OK",
-      "sha256": "461e52fc52d35c43dd0fe154c7292a502dc0ba385f504c7524925a3a83f0e338",
+      "sha256": "68d641238054fc0359100ec83cc353b8ea34be18e42bb218ea28552028b0a0f1",
       "bytes": 8047,
       "revision": null,
       "required_for_bundle": true,
@@ -38,7 +38,7 @@
       "path": "data/charts/1812.json",
       "purpose": "public chart history (max 90 rows)",
       "status": "OK",
-      "sha256": "5856b5e68a3a932e75805d9527eeea314cb14cc9d9b08b0b7c1ccc0d111a6b49",
+      "sha256": "9f49fa24bb699533091efa03083825dd85e693e7ce1af8fdf35ad7496d4b1828",
       "bytes": 13808,
       "revision": null,
       "required_for_bundle": true,
@@ -52,7 +52,7 @@
       "path": "data/charts/3038.json",
       "purpose": "public chart history (max 90 rows)",
       "status": "OK",
-      "sha256": "40409d52d820bacb66ef036786064522c4fca8febe1f4b86e698fe649ac65385",
+      "sha256": "ac93341616c9cc6601be016a0ab5a58edc77e726f15d536435e58556f6c88676",
       "bytes": 13805,
       "revision": null,
       "required_for_bundle": true,
@@ -66,7 +66,7 @@
       "path": "data/charts/5805.json",
       "purpose": "public chart history (max 90 rows)",
       "status": "OK",
-      "sha256": "4e922b7707b390e425ac795e0907cb000e11748bbf7f56e17f26c5641404691e",
+      "sha256": "0b8d370c0e82c0a4f5657c5d3f008388b18f4e293c8ae814731b01a21ec408c4",
       "bytes": 13810,
       "revision": null,
       "required_for_bundle": true,
@@ -80,7 +80,7 @@
       "path": "data/charts/6841.json",
       "purpose": "public chart history (max 90 rows)",
       "status": "OK",
-      "sha256": "317f91a2423d83355b8b73b99e3f96149e0e5a48cb6931fc2d17d72713b8eda9",
+      "sha256": "c8e824aa8a9f3ec26572941567278100bf4391bbe6528716835301a5f7dbe34e",
       "bytes": 13774,
       "revision": null,
       "required_for_bundle": true,
@@ -94,7 +94,7 @@
       "path": "data/charts/6954.json",
       "purpose": "public chart history (max 90 rows)",
       "status": "OK",
-      "sha256": "3ef464d2f29c6dff7c94fd0c2069f594a3ec11c775260ec83fa68b66f747bcc5",
+      "sha256": "947d497dbb674dc79496319f7c0b835e7858da429b31b403104295a1c6ab843a",
       "bytes": 13816,
       "revision": null,
       "required_for_bundle": true,
@@ -108,7 +108,7 @@
       "path": "data/charts/9432.json",
       "purpose": "public chart history (max 90 rows)",
       "status": "OK",
-      "sha256": "6aea9c54c4b52b7f962db8b5c07e790ff6eeb714771ee884329bf13046960b92",
+      "sha256": "64750871e6436f5ac07444838c85ec46a6c105e7516bbd85a0754b421c3882ee",
       "bytes": 16896,
       "revision": null,
       "required_for_bundle": true,
@@ -122,8 +122,8 @@
       "path": "data/deep_dive/6841.json",
       "purpose": "assembled public deep-dive source payload",
       "status": "OK",
-      "sha256": "97fa13dcc7aa5179638e7cd56b9ac5b0d3c478f5d6253136ca170ab0a3ab9eb6",
-      "bytes": 59289,
+      "sha256": "4577a5cba282e0b1d47eca40bcc82c0e25fc521eac7474c22e3f178e6001e126",
+      "bytes": 59286,
       "revision": null,
       "required_for_bundle": false,
       "as_of": null,
@@ -136,8 +136,8 @@
       "path": "data/deep_dive/6954.json",
       "purpose": "assembled public deep-dive source payload",
       "status": "OK",
-      "sha256": "ba8280434a9cac2bf9446d70e1dbeb95f4261ae47cf993ad0401778621f7b22b",
-      "bytes": 59764,
+      "sha256": "3c5f018cc3dc59df6b26dd4727656276a2cc246a90a6682d2de1159ec7e7b75f",
+      "bytes": 59761,
       "revision": null,
       "required_for_bundle": false,
       "as_of": null,
@@ -150,8 +150,8 @@
       "path": "data/deep_dive/3038.json",
       "purpose": "assembled public deep-dive source payload",
       "status": "OK",
-      "sha256": "cca01833a9a996f87d4f98b988e13082ab15f58e33046025f40995199187468d",
-      "bytes": 55610,
+      "sha256": "f5369d49f1b2428701654a4272d08632475be711c0795a00684453ba856e5683",
+      "bytes": 55607,
       "revision": null,
       "required_for_bundle": false,
       "as_of": null,
@@ -164,8 +164,8 @@
       "path": "data/deep_dive/9432.json",
       "purpose": "assembled public deep-dive source payload",
       "status": "OK",
-      "sha256": "8f1584bd3172b8dcb233602d8b85b9b94bc9d4432acbac6d0acc4e65a8ad8b21",
-      "bytes": 62469,
+      "sha256": "ac3400487e76675ca9fdb3f3f4ad39f0ba7098e258eb403bdc36773130f7c2a4",
+      "bytes": 62466,
       "revision": null,
       "required_for_bundle": false,
       "as_of": null,
@@ -178,8 +178,8 @@
       "path": "data/deep_dive/1812.json",
       "purpose": "assembled public deep-dive source payload",
       "status": "OK",
-      "sha256": "08f8a28d33577aef96ca1ccae92da6117716dcf0353f801ab75678c157c1b976",
-      "bytes": 59133,
+      "sha256": "2bcdc25f9f83d7b58fdeb4587e4f8bced0f59f3a44ab6d500f733278835c93a1",
+      "bytes": 59130,
       "revision": null,
       "required_for_bundle": false,
       "as_of": null,
@@ -199,8 +199,8 @@
         "ticker": "6841.T",
         "name": "横河電機",
         "path": "data/deep_dive/6841.json",
-        "sha256": "97fa13dcc7aa5179638e7cd56b9ac5b0d3c478f5d6253136ca170ab0a3ab9eb6",
-        "bytes": 59289
+        "sha256": "4577a5cba282e0b1d47eca40bcc82c0e25fc521eac7474c22e3f178e6001e126",
+        "bytes": 59286
       },
       {
         "security_id": "SEC_JP_6954",
@@ -208,8 +208,8 @@
         "ticker": "6954.T",
         "name": "ファナック",
         "path": "data/deep_dive/6954.json",
-        "sha256": "ba8280434a9cac2bf9446d70e1dbeb95f4261ae47cf993ad0401778621f7b22b",
-        "bytes": 59764
+        "sha256": "3c5f018cc3dc59df6b26dd4727656276a2cc246a90a6682d2de1159ec7e7b75f",
+        "bytes": 59761
       },
       {
         "security_id": "SEC_JP_3038",
@@ -217,8 +217,8 @@
         "ticker": "3038.T",
         "name": "神戸物産",
         "path": "data/deep_dive/3038.json",
-        "sha256": "cca01833a9a996f87d4f98b988e13082ab15f58e33046025f40995199187468d",
-        "bytes": 55610
+        "sha256": "f5369d49f1b2428701654a4272d08632475be711c0795a00684453ba856e5683",
+        "bytes": 55607
       },
       {
         "security_id": "SEC_JP_9432",
@@ -226,8 +226,8 @@
         "ticker": "9432.T",
         "name": "NTT",
         "path": "data/deep_dive/9432.json",
-        "sha256": "8f1584bd3172b8dcb233602d8b85b9b94bc9d4432acbac6d0acc4e65a8ad8b21",
-        "bytes": 62469
+        "sha256": "ac3400487e76675ca9fdb3f3f4ad39f0ba7098e258eb403bdc36773130f7c2a4",
+        "bytes": 62466
       },
       {
         "security_id": "SEC_JP_1812",
@@ -235,8 +235,8 @@
         "ticker": "1812.T",
         "name": "鹿島建設",
         "path": "data/deep_dive/1812.json",
-        "sha256": "08f8a28d33577aef96ca1ccae92da6117716dcf0353f801ab75678c157c1b976",
-        "bytes": 59133
+        "sha256": "2bcdc25f9f83d7b58fdeb4587e4f8bced0f59f3a44ab6d500f733278835c93a1",
+        "bytes": 59130
       }
     ]
   }
