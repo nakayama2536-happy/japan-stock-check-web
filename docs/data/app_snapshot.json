@@ -5,11 +5,11 @@
   "analytics_version": "1.2.0-shadow",
   "decision_mode": "SHADOW",
   "run_id": "RUN_20261230_1700",
-  "run_status": "SHADOW_PARTIAL",
+  "run_status": "SHADOW_COMMITTED",
   "latest_decision_run_id": "RUN_20261230_1700",
   "latest_decision_as_of": "2026-12-30",
   "market_run_id": "RUN_20261230_1700",
-  "market_run_status": "SHADOW_PARTIAL",
+  "market_run_status": "SHADOW_COMMITTED",
   "market_environment": [
     {
       "market_id": "NIKKEI225",
@@ -206,8 +206,8 @@
       "ticker": "JPY=X",
       "name": "USD/JPY",
       "status": "OK",
-      "value": 162.440002,
-      "change_pct": -0.0879,
+      "value": 162.475006,
+      "change_pct": -0.0664,
       "direction": "DOWN",
       "as_of": "2026-12-30",
       "unit": "円/USD",
@@ -288,13 +288,13 @@
         },
         {
           "date": "2026-12-30",
-          "value": 162.440002
+          "value": 162.475006
         }
       ]
     }
   ],
-  "updated_at": "2026-12-30T18:25:47.206976+09:00",
-  "market_checked_at": "2026-12-30T18:25:47.206976+09:00",
+  "updated_at": "2026-12-30T18:42:56.788088+09:00",
+  "market_checked_at": "2026-12-30T18:42:56.788088+09:00",
   "next_recheck_at": "2027-01-04T15:45:00+09:00",
   "next_recheck_kind": "PRIMARY",
   "backup_recheck_at": "2027-01-04T16:15:00+09:00",
@@ -303,7 +303,7 @@
     "run_count": 62,
     "security_check_count": 317,
     "source_fetch_rate": 0.9968,
-    "ohlcv_match_rate": 0.9715,
+    "ohlcv_match_rate": 0.9747,
     "decision_sample_count": 0,
     "decision_match_rate": null,
     "production_candidate": false,
@@ -1917,7 +1917,7 @@
           5172.0
         ],
         "method": "confirmed_pivot_2x2_atr_cluster",
-        "cluster_width": 38.01,
+        "cluster_width": 38.04,
         "support_1": 4977.0,
         "resistance_1": 5096.67
       },
@@ -1935,15 +1935,15 @@
         "主要抵抗帯を回復",
         "主要抵抗帯回復"
       ],
-      "data_quality": "HOLD",
-      "source_gate_reason": "HIGH_MISMATCH",
+      "data_quality": "PROVISIONAL",
+      "source_gate_reason": "SHADOW_SOURCE_MATCH",
       "source_evidence": {
         "primary": "YFINANCE_REFERENCE",
         "independent": "KABUTAN",
-        "crosscheck_match": false,
+        "crosscheck_match": true,
         "diffs": {
           "open": 0.0,
-          "high": 1.0,
+          "high": 0.0,
           "low": 0.0,
           "close": 0.0,
           "volume": 0.0
